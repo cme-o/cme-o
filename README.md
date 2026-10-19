@@ -12,7 +12,7 @@ $${\color{#1B3338}sometimes,}$$ $${\color{#22494A}something}$$ ㅤ $${\color{#27
 </p>
 
 <p align="left">
- <a href= "https://set.atabook.org"> ata</a> ㅤ $${\color{#558A66}𓏵}$$ ㅤ <a href= "https://pronouns.cc/@ahri">prns.cc</a> ㅤ $${\color{#B0A271}𓏵}$$ ㅤ <a href= "https://rentry.co/cmeo">rentry</a> ㅤ $${\color{#C9CC95}𓏵}$$ ㅤ <a href= "https://x.com/PIPIPIPIPIFOREN">credit</a>  
+ <a href= "https://ahri.atabook.org"> ata</a> ㅤ $${\color{#558A66}𓏵}$$ ㅤ <a href= "https://pronouns.cc/@ahri">prns.cc</a> ㅤ $${\color{#B0A271}𓏵}$$ ㅤ <a href= "https://rentry.co/cmeo">rentry</a> ㅤ $${\color{#C9CC95}𓏵}$$ ㅤ <a href= "https://x.com/PIPIPIPIPIFOREN">credit</a>  
 </p>
 
 <p align="left">
