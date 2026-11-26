@@ -3,7 +3,7 @@
 <div align="left"> ㅤ </div>
 <div align="left"> ㅤ </div>
 <p align="left">
-$${\color{#558A66}cam}$$ $${\color{#276658}or}$$ $${\color{#B0A271}cmeo}$$ ㅤ $${\color{#276658}♡}$$ $${\color{#276658}he}$$ </br>
+$${\color{#558A66}cam}$$ $${\color{#276658}or}$$ $${\color{#B0A271}cmeo}$$ ㅤ $${\color{#276658}he}$$ $${\color{#276658}she}$$ </br>
 $${\color{#558A66}17.yo}$$ $${\color{#B0A271}08/26}$$ ㅤ $${\color{#276658}or}$$ $${\color{#276658}it}$$ </br>
 ㅤ
 
@@ -26,5 +26,3 @@ $${\color{#558A66}LoL}$$ $${\color{#B0A271}player}$$ ㅤ $${\color{#276658}NA}$$
 $${\color{#558A66}sett}$$ $${\color{#B0A271}yume}$$ ㅤ $${\color{#276658}hypersharer}$$ ㅤ</br>
 $${\color{#BEC19E}+}$$ $${\color{#BEC19E}ahri,}$$ $${\color{#BEC19E}xayah,}$$ $${\color{#BEC19E}rakan}$$ ㅤ</br>
 </p>
-
-yo yurislop stop stealing my skins girl ✌️
