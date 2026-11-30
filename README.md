@@ -1,28 +1,33 @@
-<img align="left" src="https://file.garden/aLb51Fo8eB2dIZRH/image_2026-07-26_162850310.png">
-<div align="left"> ㅤ </div>
-<div align="left"> ㅤ </div>
-<div align="left"> ㅤ </div>
-<p align="left">
-$${\color{#558A66}cam}$$ $${\color{#276658}or}$$ $${\color{#B0A271}cmeo}$$ ㅤ $${\color{#276658}he}$$ $${\color{#276658}she}$$ </br>
-$${\color{#558A66}17.yo}$$ $${\color{#B0A271}08/26}$$ ㅤ $${\color{#276658}or}$$ $${\color{#276658}it}$$ </br>
+<img align="right" src="https://file.garden/aLb51Fo8eB2dIZRH/image_2026-11-29_181947350.png">
+<div align="right"> ㅤ </div>
+<div align="right"> ㅤ </div>
+<div align="right"> ㅤ </div>
+<p align="center">
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤ $${\color{#97B8B8}cam}$$ $${\color{#e64a53}or}$$ $${\color{#CFCCA6}molly}$$ ㅤ $${\color{#CFCCA6}he}$$ $${\color{#e64a53}she}$$ $${\color{#97B8B8}⤵︎}$$ </br>
+ㅤㅤㅤㅤㅤㅤㅤㅤ $${\color{#97B8B8}17.yo}$$ $${\color{#e64a53}08.26}$$ ㅤ $${\color{#CFCCA6}𖹭}$$ ㅤ $${\color{#e64a53}or}$$ $${\color{#BDC7B5}it}$$ $${\color{#97B8B8}its}$$ </br>
+ㅤㅤㅤㅤㅤㅤㅤㅤ $${\color{#97B8B8}audhd}$$ $${\color{#BDC7B5}bpd}$$ㅤ $${\color{#e64a53}saph}$$ $${\color{#97B8B8}gender𝗳𝗮𝗲}$$ </br>
+ㅤ
+<p align="center">
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤ $${\color{#97B8B8}silt}$$ $${\color{#A1BCB7}in}$$ $${\color{#AAC0B6}the}$$ $${\color{#B3C3B6}meadow}$$ ㅤ $${\color{#C2C8B1}salt}$$ $${\color{#C6C9AE}in}$$ $${\color{#CBCBAA}your}$$ $${\color{#CFCCA6}eyes}$$ </br>
+ㅤㅤㅤㅤㅤㅤㅤㅤ $${\color{#97B8B8}you}$$ $${\color{#A1BCB7}sing}$$ $${\color{#AAC0B6}your}$$ $${\color{#B3C3B6}song,}$$ ㅤ $${\color{#C2C8B1}i'll}$$ $${\color{#C6C9AE}sing}$$ $${\color{#CBCBAA}you}$$ $${\color{#CFCCA6}mine}$$ </br>
+</p>
+<p align="center">
+ㅤㅤㅤㅤㅤㅤㅤㅤ $${\color{#e64a53}დㅤ}$$ <a href= "https://rentry.co/cmeo">rentry</a> $${\color{#CFCCA6},°}$$ <a href= "https://ahri.atabook.org"> ata</a> $${\color{#97B8B8}○`}$$ <a href= "https://pronouns.cc/@ahri">prns</a> $${\color{#e64a53}ㅤ➹}$$ </a>  
+</p>
+
+<p align="center">
+ㅤㅤㅤㅤㅤㅤ ㅤ ㅤ $${\color{#97B8B8}moments}$$ $${\color{#A1BCB7}of}$$ $${\color{#B3C3B6}silence}$$ ㅤ $${\color{#C2C8B1}hold}$$ $${\color{#CBCBAA}your}$$ $${\color{#CFCCA6}disdain}$$ </br>
+ㅤㅤㅤㅤㅤ ㅤ ㅤ ㅤ $${\color{#97B8B8}be}$$ $${\color{#A1BCB7}still}$$ $${\color{#AAC0B6}and}$$ $${\color{#B3C3B6}listen}$$ ㅤ $${\color{#C2C8B1}out}$$ $${\color{#C6C9AE}for}$$ $${\color{#CBCBAA}the}$$ $${\color{#CFCCA6}rain}$$ </br>
+</p>
 ㅤ
 
-$${\color{#1B3338}sometimes,}$$ $${\color{#22494A}something}$$ ㅤ $${\color{#276658}in}$$ $${\color{#558A66}the}$$ $${\color{#80946A}space}$$ $${\color{#B0A271}after}$$ $${\color{#BAB882}our}$$ $${\color{#C9CC95}time}$$ ㅤ</br>
-ㅤ $${\color{#1B3338}confuses}$$ $${\color{#22494A}when}$$ $${\color{#558A66}you}$$ ㅤ $${\color{#80946A}were,}$$ $${\color{#B0A271}then}$$ $${\color{#BAB882}weren't}$$ $${\color{#C9CC95}mine}$$ ㅤ</br>
+<p align="center">
+ㅤㅤㅤㅤㅤㅤㅤ ㅤ $${\color{#97B8B8}alt}$$ $${\color{#BDC7B5}names}$$ $${\color{#e64a53}+}$$ $${\color{#CFCCA6}nick}$$ $${\color{#AAC0B6}names}$$ </br>
+ㅤㅤㅤㅤㅤㅤㅤㅤ $${\color{#97B8B8}phel,}$$ $${\color{#BDC7B5}angel,}$$ $${\color{#CFCCA6}meo,}$$ $${\color{#BDC7B5}ahri,}$$ $${\color{#97B8B8}xayah}$$ </br>
+ㅤㅤㅤㅤㅤㅤㅤㅤ $${\color{#e64a53}close}$$ $${\color{#e64a53}only:}$$ $${\color{#CFCCA6}stacy,}$$ $${\color{#BDC7B5}bugs,}$$ $${\color{#97B8B8}kanna}$$ </br>
 </p>
+<div align="center"> ㅤ </div>
 
-<p align="left">
- <a href= "https://ahri.atabook.org"> ata</a> ㅤ $${\color{#558A66}𓏵}$$ ㅤ <a href= "https://pronouns.cc/@ahri">prns.cc</a> ㅤ $${\color{#B0A271}𓏵}$$ ㅤ <a href= "https://rentry.co/cmeo">rentry</a> ㅤ $${\color{#C9CC95}𓏵}$$ ㅤ <a href= "https://x.com/PIPIPIPIPIFOREN">credit</a>  
-</p>
-
-<p align="left">
-$${\color{#1B3338}baby,}$$ $${\color{#22494A}can}$$ $${\color{#276658}you}$$ $${\color{#558A66}tell}$$ $${\color{#80946A}me}$$ ㅤ $${\color{#80946A}if}$$ $${\color{#B0A271}it}$$ $${\color{#BAB882}hurts}$$ $${\color{#C9CC95}like}$$ $${\color{#C9CC95}that?}$$ ㅤㅤ</br>
-ㅤㅤㅤㅤ $${\color{#22494A}does}$$ $${\color{#558A66}it}$$ $${\color{#80946A}hurt}$$ ㅤ $${\color{#B0A271}like}$$ $${\color{#BAB882}that?}$$ ㅤㅤ</br>
-</p>
-ㅤ
-
-<p align="left">
-$${\color{#558A66}LoL}$$ $${\color{#B0A271}player}$$ ㅤ $${\color{#276658}NA}$$ $${\color{#276658}only}$$ </br>
-$${\color{#558A66}sett}$$ $${\color{#B0A271}yume}$$ ㅤ $${\color{#276658}hypersharer}$$ ㅤ</br>
-$${\color{#BEC19E}+}$$ $${\color{#BEC19E}ahri,}$$ $${\color{#BEC19E}xayah,}$$ $${\color{#BEC19E}rakan}$$ ㅤ</br>
-</p>
+<div align="center"> ㅤ </div>
+<div align="center"> ㅤ </div>
+<img align="center" src="https://file.garden/aLb51Fo8eB2dIZRH/image_2026-11-29_182354022.png">
