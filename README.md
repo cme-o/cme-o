@@ -2,6 +2,8 @@
 <div align="right"> ㅤ </div>
 <div align="right"> ㅤ </div>
 <div align="right"> ㅤ </div>
+<div align="right"> ㅤ </div>
+<div align="right"> ㅤ </div>
 <p align="center">
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤ $${\color{#97B8B8}cam}$$ $${\color{#e64a53}or}$$ $${\color{#CFCCA6}molly}$$ ㅤ $${\color{#CFCCA6}he}$$ $${\color{#e64a53}she}$$ $${\color{#97B8B8}⤵︎}$$ </br>
 ㅤㅤㅤㅤㅤㅤㅤㅤ $${\color{#97B8B8}17.yo}$$ $${\color{#e64a53}08.26}$$ ㅤ $${\color{#CFCCA6}𖹭}$$ ㅤ $${\color{#e64a53}or}$$ $${\color{#BDC7B5}it}$$ $${\color{#97B8B8}its}$$ </br>
@@ -26,6 +28,7 @@
 ㅤㅤㅤㅤㅤㅤㅤㅤ $${\color{#97B8B8}phel,}$$ $${\color{#BDC7B5}angel,}$$ $${\color{#CFCCA6}meo,}$$ $${\color{#BDC7B5}ahri,}$$ $${\color{#97B8B8}xayah}$$ </br>
 ㅤㅤㅤㅤㅤㅤㅤㅤ $${\color{#e64a53}close}$$ $${\color{#e64a53}only:}$$ $${\color{#CFCCA6}stacy,}$$ $${\color{#BDC7B5}bugs,}$$ $${\color{#97B8B8}kanna}$$ </br>
 </p>
+<div align="center"> ㅤ </div>
 <div align="center"> ㅤ </div>
 <div align="center"> ㅤ </div>
 <div align="center"> ㅤ </div>
