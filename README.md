@@ -5,7 +5,7 @@
 <div align="right"> ㅤ </div>
 <p align="center">
 ㅤㅤㅤㅤㅤㅤㅤ $${\color{#97B8B8}cam}$$ $${\color{#e64a53}or}$$ $${\color{#CFCCA6}molly}$$ ㅤ $${\color{#CFCCA6}he}$$ $${\color{#e64a53}she}$$ $${\color{#97B8B8}⤵︎}$$ </br>
-ㅤㅤㅤㅤㅤㅤ $${\color{#97B8B8}17.yo}$$ $${\color{#e64a53}08.26}$$ ㅤ $${\color{#CFCCA6}𖹭}$$ ㅤ $${\color{#e64a53}or}$$ $${\color{#BDC7B5}it}$$ $${\color{#97B8B8}its}$$ </br>
+ㅤㅤㅤㅤㅤㅤ $${\color{#97B8B8}17.yo}$$ $${\color{#e64a53}08.26}$$ ㅤ $${\color{#CFCCA6}𖹭}$$ ㅤ $${\color{#e64a53}or}$$ $${\color{#C2C8B1}it}$$ $${\color{#97B8B8}its}$$ </br>
 ㅤㅤㅤㅤㅤㅤ $${\color{#97B8B8}audhd}$$ $${\color{#BDC7B5}bpd}$$ㅤ $${\color{#e64a53}saph}$$ $${\color{#97B8B8}gender𝗳𝗮𝗲}$$ </br>
 ㅤ
 <p align="center">
