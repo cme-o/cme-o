@@ -27,7 +27,9 @@
 ㅤㅤㅤㅤㅤㅤㅤㅤ $${\color{#e64a53}close}$$ $${\color{#e64a53}only:}$$ $${\color{#CFCCA6}stacy,}$$ $${\color{#BDC7B5}bugs,}$$ $${\color{#97B8B8}kanna}$$ </br>
 </p>
 <div align="center"> ㅤ </div>
-
+<div align="center"> ㅤ </div>
+<div align="center"> ㅤ </div>
+<div align="center"> ㅤ </div>
 <div align="center"> ㅤ </div>
 <div align="center"> ㅤ </div>
 <img align="center" src="https://file.garden/aLb51Fo8eB2dIZRH/image_2026-11-29_194548416.png">
