@@ -3,7 +3,6 @@
 <div align="right"> ㅤ </div>
 <div align="right"> ㅤ </div>
 <div align="right"> ㅤ </div>
-<div align="right"> ㅤ </div>
 <p align="center">
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤ $${\color{#97B8B8}cam}$$ $${\color{#e64a53}or}$$ $${\color{#CFCCA6}molly}$$ ㅤ $${\color{#CFCCA6}he}$$ $${\color{#e64a53}she}$$ $${\color{#97B8B8}⤵︎}$$ </br>
 ㅤㅤㅤㅤㅤㅤㅤㅤ $${\color{#97B8B8}17.yo}$$ $${\color{#e64a53}08.26}$$ ㅤ $${\color{#CFCCA6}𖹭}$$ ㅤ $${\color{#e64a53}or}$$ $${\color{#BDC7B5}it}$$ $${\color{#97B8B8}its}$$ </br>
