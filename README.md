@@ -30,4 +30,4 @@
 
 <div align="center"> ㅤ </div>
 <div align="center"> ㅤ </div>
-<img align="center" src="https://file.garden/aLb51Fo8eB2dIZRH/image_2026-11-29_182354022.png">
+<img align="center" src="https://file.garden/aLb51Fo8eB2dIZRH/image_2026-11-29_194224478.png">
