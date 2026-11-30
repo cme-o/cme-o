@@ -32,7 +32,7 @@
 <p align="center">
 ㅤㅤㅤㅤㅤ ㅤ $${\color{#e64a53}➸}$$ $${\color{#AAC0B6}◞︵𓂃౨◟}$$ $${\color{#e64a53}𖹭}$$ </br>
 </p>
-<div align="center"> ㅤ </div>
+
 <div align="center"> ㅤ </div>
 <div align="center"> ㅤ </div>
 <div align="center"> ㅤ </div>
